@@ -1,0 +1,22 @@
+{
+  "name": "@gallagher/agent-library",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Meta package for installing shared agent libraries from GitHub and exporting the centralized agent definition.",
+  "main": "src/index.js",
+  "files": [
+    "agents/agent.md",
+    "src/index.js",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "install-caveman": "npm install github:juliusbrussee/caveman",
+    "install-lean-ctx": "npm install github:yvgude/lean-ctx",
+    "install-dependencies": "npm run install-caveman && npm run install-lean-ctx"
+  },
+  "license": "MIT"
+}
